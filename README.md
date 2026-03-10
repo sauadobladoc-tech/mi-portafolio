@@ -1,7 +1,5 @@
 # Mi proyecto
 
-Descripción breve del proyecto.
-
 ## Tecnologías usadas
 - Vite
 - HTML
