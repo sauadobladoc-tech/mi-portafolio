@@ -1,0 +1,49 @@
+@import "./variables.less";
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: @bg;
+  color: @text;
+}
+
+.header,
+.proyectos,
+.contacto {
+  padding: 24px;
+}
+
+.header {
+  text-align: center;
+}
+
+.profesion {
+  color: @primary;
+  font-weight: bold;
+}
+
+.descripcion {
+  color: @muted;
+}
+
+h1,
+h2 {
+  color: @primary;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.card {
+  background: @card;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.12);
+}
+
+.contacto {
+  text-align: center;
+}
